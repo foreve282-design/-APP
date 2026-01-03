@@ -1,0 +1,7 @@
+{
+  "name": "冰箱救星 AI (Fridge Hero AI)",
+  "description": "一款專為廚房小白設計的 AI 應用，自動偵測冰箱剩餘食材，並智慧生成食譜建議，輕鬆清冰箱不浪費。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
